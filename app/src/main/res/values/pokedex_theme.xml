@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="poke_red">#C62828</color>
+    <color name="poke_bg">#FFF6F4</color>
+    <color name="poke_text">#1F1F1F</color>
+    <color name="poke_text_soft">#5F5F5F</color>
+    <color name="poke_yellow">#FFCB05</color>
+
+    <style name="Theme.Pokedex" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/poke_red</item>
+        <item name="colorSecondaryContainer">@color/poke_yellow</item>
+        <item name="android:windowBackground">@color/poke_bg</item>
+    </style>
+</resources>
