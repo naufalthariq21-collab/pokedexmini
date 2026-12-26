@@ -95,9 +95,9 @@ class MainViewModel : ViewModel() {
                 launch {
                     request("Gagal memuat tipe Pokémon.") {
                         val members = api.getType(type).pokemon
-                        typeMembers[type] = members.map { it.pokemon.name }.toSet()
-                        members.filter { it.slot == 1 }
-                            .forEach { primaryType[it.pokemon.name] = type }
+                        val slot1Members = members.filter { it.slot == 1 }
+                        typeMembers[type] = slot1Members.map { it.pokemon.name }.toSet()
+                        slot1Members.forEach { primaryType[it.pokemon.name] = type }
                         publish()
                     }
                 }
